@@ -4,7 +4,7 @@ title: Cairn Privacy Policy
 
 # Cairn Privacy Policy
 
-**Effective date: July 6, 2026**
+**Effective date: December 2, 2026**
 
 ## The short version
 
@@ -20,13 +20,24 @@ Cairn is a voice journal for parents. When you record a moment, the app saves:
 
 - the **audio recording**,
 - a **transcript** of what you said,
+- any **photo** you choose to add to a moment,
 - details you enter yourself (your children's first names, optional birthdays,
   a color),
 - and small settings (like which child you last recorded for).
 
-All of it is stored **only on your device**, in Cairn's private app storage.
-Nothing is uploaded anywhere. If you export a book (PDF and audio), the export
-goes only where you choose to send it.
+All of it is stored on your device, in Cairn's private app storage. Cairn
+sends none of it anywhere: not to us, and not to anyone else. If you export a
+book (PDF, audio and photos), the export goes only where you choose to send it.
+
+## Backups and moving to a new iPhone
+
+If you back up your iPhone, with iCloud Backup or to a computer, Apple's backup
+includes Cairn's data along with the rest of your phone, the same way it
+includes your other apps. That copy belongs to your Apple Account and is
+covered by Apple's privacy policy. We cannot see it. It is also what brings
+your library to a new iPhone when you restore from a backup or transfer
+directly from your old phone. You can leave Cairn out of iCloud Backup in your
+iPhone's iCloud settings.
 
 ## What we collect
 
@@ -52,6 +63,10 @@ the other way.)
   Apple's permission dialog is standard for this feature; in Cairn's case the
   recognition runs locally and nothing is sent to Apple's servers by Cairn.
 
+Cairn does not ask for access to your photo library. When you add a photo to
+a moment, you choose it in Apple's photo picker and only that photo is copied
+into Cairn.
+
 If you decline either, the rest of the app still works; you can change your
 mind anytime in Settings.
 
@@ -72,10 +87,11 @@ device, under your control, until you choose to export or share it.
 ## Your data, your control
 
 - **Export:** you can export each child's complete book (PDF plus all original
-  audio) at any time, from the app.
+  audio and photos) at any time, from the app.
 - **Deletion:** deleting the app from your iPhone deletes everything Cairn
   stored. (Export first if you want to keep your recordings — we have no copy
-  and cannot recover them.)
+  and cannot recover them. If you back up your iPhone, your backup may still
+  hold them.)
 
 ## Changes
 
@@ -86,4 +102,4 @@ any such change ships.
 
 ## Contact
 
-Questions about privacy: designedbynims@gmail.com
+Questions about privacy: **designedbynims@gmail.com**

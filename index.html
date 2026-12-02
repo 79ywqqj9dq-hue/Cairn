@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cairn: a voice journal for your kids, in your own words</title>
+<meta name="description" content="Cairn asks one question a day about your kids. You answer out loud for about twenty seconds. Over time it becomes a book for each child, in your words and your voice. Private, on your iPhone. Free to start, one price to unlock, no subscription.">
+<meta property="og:title" content="Cairn: a voice journal for your kids">
+<meta property="og:description" content="One question a day. Twenty seconds of your voice. A book for each of your kids, in your own words.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://79ywqqj9dq-hue.github.io/Cairn/img/book.webp">
+<meta property="og:url" content="https://79ywqqj9dq-hue.github.io/Cairn/">
+<link rel="canonical" href="https://79ywqqj9dq-hue.github.io/Cairn/">
+<meta name="apple-itunes-app" content="app-id=6784466874">
+<style>
+  :root {
+    --paper: #FAF6EE; --book: #F7F1E6; --card: #F3ECE0; --line: #E6DCCB;
+    --ink: #2C2823; --ink-2: #6E655B; --clay: #B27A54; --clay-dark: #9A6542;
+    --serif: "New York", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6; }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--clay-dark); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header.site { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; }
+  .brand { display: flex; align-items: center; gap: 10px; font-family: var(--serif); font-size: 22px; font-weight: 600; color: var(--ink); text-decoration: none; }
+  .brand svg { width: 30px; height: 30px; }
+  header.site nav a { margin-left: 22px; font-size: 15px; color: var(--ink-2); text-decoration: none; }
+  header.site nav a:hover { color: var(--ink); }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.12; margin: 0; letter-spacing: -0.01em; }
+  h1 { font-size: clamp(38px, 6.2vw, 62px); }
+  h2 { font-size: clamp(28px, 4vw, 40px); }
+  h3 { font-size: 22px; }
+  p { margin: 0 0 1em; }
+  .rule { width: 46px; height: 4px; border-radius: 2px; background: var(--clay); margin-bottom: 26px; }
+  .hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 56px; align-items: center; padding: 44px 0 76px; }
+  .hero p.lead { font-size: 20px; color: var(--ink-2); margin: 22px 0 30px; max-width: 30em; }
+  .btn { display: inline-block; background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 600; padding: 15px 26px; border-radius: 999px; font-size: 17px; }
+  .btn:hover { background: #000; }
+  .btn.ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); margin-left: 10px; }
+  .fine { font-size: 14px; color: var(--ink-2); margin-top: 16px; }
+  .phone { border-radius: 44px; border: 10px solid #1A1715; overflow: hidden; background: #1A1715; box-shadow: 0 30px 60px -28px rgba(60, 40, 20, .45); max-width: 320px; margin: 0 auto; }
+  .phone img { border-radius: 34px; }
+  section { padding: 76px 0; }
+  section.tint { background: var(--book); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; margin-top: 44px; }
+  .step .phone { max-width: 250px; border-width: 8px; border-radius: 36px; }
+  .step .phone img { border-radius: 28px; }
+  .step h3 { margin: 26px 0 8px; }
+  .step p { color: var(--ink-2); }
+  .num { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; letter-spacing: .12em; color: var(--clay-dark); }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  .pages { position: relative; height: 520px; }
+  .pages img { position: absolute; width: 58%; box-shadow: 0 22px 44px -22px rgba(60, 40, 20, .5); }
+  .pages img.a { left: 2%; top: 10px; transform: rotate(-4deg); }
+  .pages img.b { right: 2%; top: 70px; transform: rotate(3deg); }
+  .gift { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 44px; }
+  .gift ol { padding-left: 1.2em; margin: 18px 0 0; }
+  .gift li { margin-bottom: 10px; }
+  .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 56px; margin-top: 36px; }
+  .fact { border-top: 1px solid var(--line); padding: 20px 0; }
+  .fact h3 { font-size: 19px; margin-bottom: 6px; }
+  .fact p { color: var(--ink-2); margin: 0; }
+  details { border-top: 1px solid var(--line); padding: 18px 0; }
+  details:last-of-type { border-bottom: 1px solid var(--line); }
+  summary { font-family: var(--serif); font-size: 20px; font-weight: 600; cursor: pointer; }
+  details p { color: var(--ink-2); margin: 12px 0 0; max-width: 46em; }
+  .faq { max-width: 760px; }
+  .faq h2 { margin-bottom: 28px; }
+  footer { padding: 44px 0 60px; font-size: 15px; color: var(--ink-2); }
+  footer a { margin-right: 20px; }
+  @media (max-width: 820px) {
+    .hero, .split { grid-template-columns: 1fr; gap: 40px; }
+    .hero { padding-top: 20px; }
+    .steps { grid-template-columns: 1fr; gap: 52px; }
+    .facts { grid-template-columns: 1fr; }
+    .btn.ghost { margin: 12px 0 0; }
+    .gift { padding: 28px; }
+    .pages { height: 420px; }
+    header.site nav a:not(:last-child) { display: none; }
+    section { padding: 56px 0; }
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Cairn: A Journal for Your Kids",
+  "alternateName": "Cairn",
+  "operatingSystem": "iOS 26 or later",
+  "applicationCategory": "LifestyleApplication",
+  "description": "A voice journal for parents. Cairn asks one question a day about your kids, you answer out loud for about twenty seconds, and it becomes a book for each child in your own words. Recording, transcription and organizing happen on the iPhone. Free to download with the first 10 moments free; a one-time purchase of $24.99 unlocks unlimited recording. No subscription, no account, no ads.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free download. First 10 moments free. One-time in-app purchase of $24.99 unlocks unlimited recording." },
+  "installUrl": "https://apps.apple.com/app/id6784466874"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How much does Cairn cost?", "acceptedAnswer": { "@type": "Answer", "text": "Cairn is free to download and your first 10 moments are free. After that, a one-time purchase of $24.99 unlocks unlimited recording. There is no subscription. Reading, listening to and exporting what you have already recorded is always free." } },
+    { "@type": "Question", "name": "Does Cairn use AI to write for me?", "acceptedAnswer": { "@type": "Answer", "text": "No. Cairn transcribes what you say and tidies ums and false starts. It does not rewrite you. Every passage keeps the original recording, so your kids can hear you say it. All of this runs on your iPhone." } },
+    { "@type": "Question", "name": "Where are my recordings kept?", "acceptedAnswer": { "@type": "Answer", "text": "On your iPhone. Cairn has no account and no server, and sends nothing to us or anyone else. If you back up your iPhone, your Cairn library is part of that backup and comes with you to a new phone." } },
+    { "@type": "Question", "name": "Which iPhones does Cairn work on?", "acceptedAnswer": { "@type": "Answer", "text": "Any iPhone running iOS 26 or later can record, read the book and export it. Transcript cleanup and sorting into chapters use Apple Intelligence, which needs an iPhone 15 Pro or newer." } },
+    { "@type": "Question", "name": "Can I get my book out of the app?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can export each child's book at any time as a typeset PDF with every original recording and photo. Export is never locked behind the purchase." } },
+    { "@type": "Question", "name": "How do I give Cairn as a gift?", "acceptedAnswer": { "@type": "Answer", "text": "Apple does not let free apps be gifted directly. Send an Apple Gift Card that covers the $24.99 unlock, and tell the person it is for Cairn. They download Cairn for free and use the card to unlock it." } }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="8" width="20" height="9" rx="4.5" fill="#B27A54"/><rect x="8" y="20" width="32" height="11" rx="5.5" fill="#C08C66"/><rect x="2" y="34" width="44" height="13" rx="6.5" fill="#CFA482"/></svg>
+      Cairn
+    </a>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="#gift">Give Cairn</a>
+      <a href="#questions">Questions</a>
+      <a href="https://apps.apple.com/app/id6784466874">App Store</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <div class="rule"></div>
+      <h1>Don&rsquo;t let the little things slip away.</h1>
+      <p class="lead">Cairn asks one good question a day about your kids. You answer out loud, for about twenty seconds. Over time it becomes a book for each of them, in your own words and your own voice.</p>
+      <a class="btn" href="https://apps.apple.com/app/id6784466874">Download on the App Store</a>
+      <a class="btn ghost" href="#gift">Give it as a gift</a>
+      <p class="fine">Free to start. One price to unlock. No subscription, no account, no ads.</p>
+    </div>
+    <div class="phone"><img src="img/question.webp" width="600" height="1304" alt="Cairn's main screen showing the question: What's a small thing Maya does that you'd miss if it stopped tomorrow?"></div>
+  </div>
+</div>
+
+<section class="tint" id="how">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2>One question. One tap. Just talk.</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="phone"><img loading="lazy" src="img/question.webp" width="600" height="1304" alt="A question on Cairn's main screen with a record button"></div>
+        <p class="num" style="margin-top:26px">01</p>
+        <h3 style="margin-top:4px">Cairn asks</h3>
+        <p>No blank page. One question a day, about one of your kids or all of them. Don&rsquo;t like it? Tap for another.</p>
+      </div>
+      <div class="step">
+        <div class="phone"><img loading="lazy" src="img/recording.webp" width="600" height="1304" alt="Cairn's recording screen with a waveform and a timer at fourteen seconds"></div>
+        <p class="num" style="margin-top:26px">02</p>
+        <h3 style="margin-top:4px">You answer out loud</h3>
+        <p>Twenty seconds is plenty. Your voice is saved and transcribed on your iPhone. Add a photo if you have one.</p>
+      </div>
+      <div class="step">
+        <div class="phone"><img loading="lazy" src="img/book.webp" width="600" height="1304" alt="A chapter in a child's book with a photo of a crayon drawing above the parent's words"></div>
+        <p class="num" style="margin-top:26px">03</p>
+        <h3 style="margin-top:4px">It becomes their book</h3>
+        <p>Moments sort themselves into chapters: Everyday, Who They Are, Advice, My Story, Milestones. Every passage plays back in your voice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <div class="rule"></div>
+      <h2>Yours to keep, print and give.</h2>
+      <p style="margin-top:20px; color: var(--ink-2); font-size: 19px;">Export any child&rsquo;s book whenever you like: a typeset PDF, plus every original recording and photo. Export is never locked, whether or not you have paid.</p>
+      <p style="color: var(--ink-2);">Cairn tidies &ldquo;um&rdquo;s and false starts and stops there. It never rewrites you. What your kids read is what you said.</p>
+    </div>
+    <div class="pages">
+      <img class="a" loading="lazy" src="img/page-cover.webp" width="560" height="865" alt="The cover page of an exported book, titled Maya">
+      <img class="b" loading="lazy" src="img/page-chapter.webp" width="560" height="865" alt="A page of an exported book: the chapter Everyday, a photo and a passage">
+    </div>
+  </div>
+</section>
+
+<section class="tint" id="gift">
+  <div class="wrap">
+    <div class="gift">
+      <div class="rule"></div>
+      <h2>Give Cairn to a new parent.</h2>
+      <p style="margin-top:18px; font-size: 19px; color: var(--ink-2); max-width: 36em;">It arrives today, needs no shipping, and turns into something they will keep for decades: their own voice, telling their kids&rsquo; story.</p>
+      <ol>
+        <li><strong>Send an Apple Gift Card.</strong> In the App Store, tap your profile picture, then <em>Send Gift Card by Email</em>. Choose an amount that covers the $24.99 unlock plus any sales tax; $30 is safe.</li>
+        <li><strong>Tell them it&rsquo;s for Cairn.</strong> Put it in the card&rsquo;s message, and send them this page.</li>
+        <li><strong>They unlock it.</strong> They redeem the card, download Cairn for free, and unlock it from Settings in the app. Apple spends the card&rsquo;s balance first.</li>
+      </ol>
+      <p class="fine">Apple doesn&rsquo;t let free apps be gifted directly, so a gift card is the way. The person you send it to needs an Apple Account in the same country as yours.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2>The facts.</h2>
+    <div class="facts">
+      <div class="fact"><h3>Price</h3><p>Free to download. Your first 10 moments are free. A one-time purchase of $24.99 unlocks unlimited recording. No subscription.</p></div>
+      <div class="fact"><h3>Always free</h3><p>Reading your books, listening to your recordings and exporting them. What you have recorded is yours, paid or not.</p></div>
+      <div class="fact"><h3>Private</h3><p>Recording, transcription and organizing happen on your iPhone. No account, no ads, no analytics. Cairn sends nothing to us or anyone else.</p></div>
+      <div class="fact"><h3>Your words, not AI&rsquo;s</h3><p>Cairn transcribes and lightly tidies what you say. It never writes for you, and the original recording is always kept.</p></div>
+      <div class="fact"><h3>Which iPhones</h3><p>Any iPhone on iOS 26 or later records, shows the book and exports. Transcript cleanup and chapters use Apple Intelligence: iPhone 15 Pro or newer.</p></div>
+      <div class="fact"><h3>A new phone</h3><p>Your library is part of your iPhone&rsquo;s backup, so it comes with you when you restore or transfer. Export is there as a second copy.</p></div>
+      <div class="fact"><h3>Every kid</h3><p>Each child gets their own book and their own color. Record for one, or capture a moment that belongs to all of them.</p></div>
+      <div class="fact"><h3>Who makes it</h3><p>One parent, building the app he wanted for his own kids.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tint" id="questions">
+  <div class="wrap faq">
+    <div class="rule"></div>
+    <h2>Common questions</h2>
+    <details><summary>How much does Cairn cost?</summary><p>Cairn is free to download and your first 10 moments are free. After that, a one-time purchase of $24.99 unlocks unlimited recording. There is no subscription. Reading, listening to and exporting what you have already recorded is always free.</p></details>
+    <details><summary>Does Cairn use AI to write for me?</summary><p>No. Cairn transcribes what you say and tidies &ldquo;um&rdquo;s and false starts. It does not rewrite you. Every passage keeps the original recording, so your kids can hear you say it. All of this runs on your iPhone.</p></details>
+    <details><summary>Where are my recordings kept?</summary><p>On your iPhone. Cairn has no account and no server, and sends nothing to us or anyone else. If you back up your iPhone, your Cairn library is part of that backup and comes with you to a new phone.</p></details>
+    <details><summary>Which iPhones does Cairn work on?</summary><p>Any iPhone running iOS 26 or later can record, read the book and export it. Transcript cleanup and sorting into chapters use Apple Intelligence, which needs an iPhone 15 Pro or newer.</p></details>
+    <details><summary>Can I get my book out of the app?</summary><p>Yes. You can export each child&rsquo;s book at any time as a typeset PDF with every original recording and photo. Export is never locked behind the purchase.</p></details>
+    <details><summary>How do I give Cairn as a gift?</summary><p>Apple does not let free apps be gifted directly. Send an Apple Gift Card that covers the $24.99 unlock, and tell the person it is for Cairn. They download Cairn for free and use the card to unlock it.</p></details>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>
+    <p><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a><a href="https://apps.apple.com/app/id6784466874">App Store</a></p>
+    <p>The family, words and drawing in the pictures on this page are invented for the demonstration.</p>
+  </footer>
+</div>
+</body>
+</html>

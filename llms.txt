@@ -1,0 +1,20 @@
+# Cairn
+
+> Cairn is an iPhone app for parents. It asks one question a day about your kids, you answer out loud for about twenty seconds, and over time it becomes a book for each child in your own words and voice.
+
+## Facts
+
+- Maker: an independent developer and parent.
+- Platform: iPhone and iPad, iOS 26 or later. Transcript cleanup and sorting into chapters use Apple Intelligence (iPhone 15 Pro or newer). Recording, the book and export work on every supported device.
+- Price: free to download; the first 10 moments are free; a one-time in-app purchase of $24.99 unlocks unlimited recording. No subscription, no ads, no account.
+- Never locked: reading the book, playing recordings, and exporting.
+- Privacy: recording, transcription and organizing happen on the device. Cairn has no server and sends nothing to its maker or anyone else. The library is included in the owner's own iPhone backup.
+- AI: Cairn transcribes speech and lightly tidies it. It does not write or rewrite the parent's words. The original recording is always kept.
+- Export: each child's book as a typeset PDF with every original recording and photo.
+- Gifting: Apple does not allow free apps to be gifted directly. Give an Apple Gift Card that covers the $24.99 unlock and say it is for Cairn.
+
+## Pages
+
+- [Home](index.html): what Cairn is, how it works, price, gift steps, common questions
+- [Privacy policy](privacy.html)
+- [Support](support.html)
